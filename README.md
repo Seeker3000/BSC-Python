@@ -1,6 +1,6 @@
 # BSC-Python
 
-Links to GitHub repositories containing Python source code for books from various publishers. 
+Python source code for books from various publishers as links to GitHub repositories. 
 
 ## Publishers
 
