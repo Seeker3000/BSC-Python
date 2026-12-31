@@ -2,8 +2,11 @@
 
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 Python source code for books from various publishers as links to GitHub repositories. 
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 <<<<<<< HEAD
@@ -12,6 +15,9 @@ Python source code for books from various publishers, as links to GitHub reposit
 Python source code for books from various publishers as links to GitHub repositories. 
 >>>>>>> 040924a (Update README.md)
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
