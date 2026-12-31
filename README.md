@@ -1,6 +1,20 @@
 # BSC-Python
 
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
 Python source code for books from various publishers as links to GitHub repositories. 
+=======
+=======
+>>>>>>> Stashed changes
+<<<<<<< HEAD
+Python source code for books from various publishers, as links to GitHub repositories. 
+=======
+Python source code for books from various publishers as links to GitHub repositories. 
+>>>>>>> 040924a (Update README.md)
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
 
 ## Publishers
 
