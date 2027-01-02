@@ -1,6 +1,6 @@
 # BooksSourceCode-Python
 
-Python source code for books from various publishers, as links to GitHub repositories. 
+PythonBKSC (Python Books Source Code source) contains GitHub repositories links to the source code of Python books from various publishers. 
 
 ## Publishers
 
